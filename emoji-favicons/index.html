@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emoji Favicons — turn any emoji into a crisp site icon (and ship it right)</title>
+<meta name="description" content="The complete emoji favicon guide: pick an emoji by category, generate the icon in your browser, ship the right sizes for tabs / Android / PWA / iOS, and verify it went live. No signup, nothing uploaded.">
+<style>
+  :root { --ink:#1a2332; --mut:#5a6a7f; --line:#e3e8ef; --acc:#2f6f4f; --bg:#fbfcfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:.2em 0 .4em; }
+  h2 { font-size:1.25rem; margin:2.2em 0 .6em; padding-bottom:.25em; border-bottom:1px solid var(--line); }
+  p.lede { font-size:1.06rem; color:var(--mut); }
+  table { border-collapse:collapse; width:100%; margin:1em 0 1.4em; font-size:.95rem; background:#fff; }
+  th,td { border:1px solid var(--line); padding:.55em .7em; text-align:left; vertical-align:top; }
+  th { background:#f2f5f8; font-weight:600; }
+  code { background:#eef2f6; padding:.12em .35em; border-radius:4px; font-size:.88em; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }
+  a { color:var(--acc); }
+  .tag { display:inline-block; font-size:.72rem; font-weight:600; letter-spacing:.04em; color:#fff; background:var(--acc); border-radius:4px; padding:.15em .5em; margin-right:.5em; vertical-align:1px; }
+  ul.checks { list-style:none; padding-left:0; margin:.8em 0 1.2em; }
+  ul.checks li { padding:.45em 0 .45em 1.6em; position:relative; border-bottom:1px dashed var(--line); }
+  ul.checks li:before { content:"☐"; position:absolute; left:.1em; color:var(--acc); font-size:1.05em; }
+  .note { background:#f4f9f6; border:1px solid #d8e8de; border-radius:8px; padding:.9em 1.1em; margin:1.2em 0; font-size:.95rem; }
+  footer { margin-top:3em; padding-top:1.2em; border-top:2px solid var(--line); font-size:.92rem; color:var(--mut); }
+</style>
+</head>
+<body>
+<main>
+<h1>Emoji Favicons — the complete guide</h1>
+<p class="lede">A 🐸 in the browser tab, a 🍕 on the Android home screen, a ⚔️ next to your clan's name — emoji make surprisingly good site icons for side projects, Discord-adjacent sites, game guilds, and anything that shouldn't take itself too seriously. Here's how to go from "an emoji I like" to "shipped correctly at every size" in about ten minutes, <strong>entirely in the browser</strong>. Nothing to install, no account, no uploads.</p>
+
+<h2>1 · Generate the icon (pick your starting point)</h2>
+<table>
+  <tr><th>Start from</th><th>Use</th><th>Good for</th></tr>
+  <tr><td>An emoji 🦊 🚀 🌮</td><td><a href="https://favicon.one/emoji-to-favicon/">Emoji → Favicon</a></td><td>Fastest path: type or paste an emoji, get the full size set</td></tr>
+  <tr><td>Letters / initials</td><td><a href="https://favicon.one/text-to-favicon/">Text → Favicon</a></td><td>Two-letter monogram logos ("AB", "π", "⌘") with background color control</td></tr>
+  <tr><td>Hand-written SVG</td><td><a href="https://favicon.one/svg-favicon-generator/">SVG Favicon Generator</a></td><td>Vector icons that stay crisp at every size — modern browsers read SVG favicons natively</td></tr>
+</table>
+<p>All three run client-side: the image is processed in <em>your</em> browser, so it also works for icons you wouldn't want to upload to a random web service.</p>
+
+<h2>2 · Choosing the emoji (browse by category)</h2>
+<p>If you know the vibe but not the exact emoji, browse the <a href="https://favicon.one/emoji-to-favicon/">emoji picker by category</a> — each category page lists what plays well at 16×16 (bold shapes survive; thin strokes don't):</p>
+<table>
+  <tr><th>Category</th><th>Typical use</th></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/animals-nature/">Animals &amp; Nature</a></td><td>Pet blogs, wildlife projects, mascot-driven brands — 🦊 🐸 🌿 survive tiny sizes best</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/smileys-emotion/">Smileys &amp; Emotion</a></td><td>Personal sites and portfolios — 🙂 😎 🔥 read clearly even at 16px</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/food-drink/">Food &amp; Drink</a></td><td>Restaurants, recipes, food-truck pages — 🍕 🌮 ☕ are tab-icon classics</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/flags/">Flags</a></td><td>Country/language-specific sites and regional clans — ⚡ note: Windows renders flags as letter pairs, test before shipping</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/travel-places/">Travel &amp; Places</a></td><td>Travel blogs, city guides — 🗻 🗽 🏝️</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/activities/">Activities</a></td><td>Sports and game guild pages — ⚽ 🎮 🏆</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/people-body/">People &amp; Body</a></td><td>Team pages, avatars-as-icons — 🧑‍💻 🥷</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/objects/">Objects</a></td><td>Tools and utility apps — 🔧 📦 💡</td></tr>
+  <tr><td><a href="https://favicon.one/emoji-to-favicon/category/symbols/">Symbols</a></td><td>Minimal, monochrome-ish marks — ⚡ ♻️ ✅ often outperform pictorial emoji at 16×16</td></tr>
+</table>
+<div class="note"><strong>Windows caveat:</strong> several emoji (notably flags and some symbol sequences) render differently or not at all on Windows browsers. Always eyeball the generated PNG previews — the generator rasterizes the emoji, so what you export is what everyone sees, <em>if</em> the source glyph existed on your machine.</div>
+
+<h2>3 · Ship the full size ladder, not one 32×32 PNG</h2>
+<ul class="checks">
+  <li><span class="tag">SHIP</span> One emoji rasterized once is not a set. Export the ladder: <a href="https://favicon.one/size/16x16/">16×16</a> tab · <a href="https://favicon.one/size/32x32/">32×32</a> retina tab/taskbar · <a href="https://favicon.one/size/192x192/">192×192</a> Android home screen · <a href="https://favicon.one/size/512x512/">512×512</a> PWA splash</li>
+  <li><span class="tag">SHIP</span> iOS ignores <code>favicon.ico</code> completely — you need a 180×180 <code>apple-touch-icon</code> too; the <a href="https://favicon.one/blog/apple-touch-icon-guide/">apple-touch-icon guide</a> covers the sizing and the black-background pitfall</li>
+  <li><span class="tag">SHIP</span> Emoji are raster-derived, so don't upscale a 32px export to 512px — generate each size from the original emoji instead</li>
+  <li><span class="tag">SHIP</span> Wondering whether to also ship an SVG icon alongside the PNGs? <a href="https://favicon.one/blog/svg-vs-png-favicon/">SVG vs PNG favicon</a> breaks down when each wins</li>
+</ul>
+
+<h2>4 · Verify it actually went live</h2>
+<ul class="checks">
+  <li><span class="tag">VERIFY</span> Deployed but see the old icon? That's cache, not your code — hard reload, then cache-bust the href (<code>?v=2</code>)</li>
+  <li><span class="tag">VERIFY</span> Run the deployed site through the <a href="https://favicon.one/favicon-checker/">Favicon Checker</a> — it reads the live page and shows every declared icon and its resolved size</li>
+  <li><span class="tag">VERIFY</span> Want to see what emoji icons other sites shipped (or recover one you lost)? The <a href="https://favicon.one/favicon-downloader/">Favicon Downloader</a> pulls any site's full icon set</li>
+  <li><span class="tag">VERIFY</span> Icon deployed but not showing at all? Work the <a href="https://easy28.github.io/favicon-debugging-checklist/">favicon debugging checklist</a> — symptom → cause → fix for all ten common causes</li>
+</ul>
+
+<h2>5 · More favicon reading</h2>
+<p>The full archive lives on the <a href="https://favicon.one/blog/">Favicon.one blog</a> — per-stack setup guides (HTML, Next.js, React, WordPress, Shopify), the 2026 size guide, and dark-mode Safari icons.</p>
+
+<footer>Related: <a href="https://easy28.github.io/favicon-debugging-checklist/">The Favicon Debugging Checklist</a> · <a href="https://easy28.github.io/favicon-size-cheatsheet/">Favicon Sizes &amp; Formats Cheat Sheet</a> · Tools are part of <a href="https://favicon.one/">Favicon.one</a> — free, no signup, everything processed in your browser.</footer>
+</main>
+</body>
+</html>
